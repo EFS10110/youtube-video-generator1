@@ -8,17 +8,24 @@ from pathlib import Path
 # プロジェクトのルートディレクトリ
 PROJECT_ROOT = Path(__file__).parent.absolute()
 
-# 出力ディレクトリ
-OUTPUT_DIR = PROJECT_ROOT / "output"
-SCRIPTS_DIR = OUTPUT_DIR / "scripts"
-AUDIO_DIR = OUTPUT_DIR / "audio"
-IMAGES_DIR = OUTPUT_DIR / "images"
-VIDEOS_DIR = OUTPUT_DIR / "videos"
-SUBTITLES_DIR = OUTPUT_DIR / "subtitles"
-STORIES_DIR = PROJECT_ROOT / "stories"
+# ============================================================
+# 統合出力ディレクトリ（全ての生成データをここに集約）
+# ============================================================
+GENERATED_DIR = PROJECT_ROOT / "generated"
+
+# 中間ファイル（作業用）
+TEMP_DIR = GENERATED_DIR / "temp"
+SCRIPTS_DIR = TEMP_DIR / "scripts"
+AUDIO_DIR = TEMP_DIR / "audio"
+IMAGES_DIR = TEMP_DIR / "images"
+VIDEOS_DIR = TEMP_DIR / "videos"
+SUBTITLES_DIR = TEMP_DIR / "subtitles"
+
+# 最終成果物（ストーリーごとにフォルダ分け）
+STORIES_DIR = GENERATED_DIR / "stories"
 
 # 出力ディレクトリを自動生成
-for d in [OUTPUT_DIR, SCRIPTS_DIR, AUDIO_DIR, IMAGES_DIR, VIDEOS_DIR, SUBTITLES_DIR, STORIES_DIR]:
+for d in [GENERATED_DIR, TEMP_DIR, SCRIPTS_DIR, AUDIO_DIR, IMAGES_DIR, VIDEOS_DIR, SUBTITLES_DIR, STORIES_DIR]:
     d.mkdir(parents=True, exist_ok=True)
 
 # 動画設定

@@ -22,25 +22,19 @@ env/
 Thumbs.db
 *.log
 
-# Generated output files
-output/scripts/*
-output/audio/*
-output/images/*
-output/videos/*
-output/subtitles/*
-
-# But keep .gitkeep placeholders for empty directories
-!output/scripts/.gitkeep
-!output/audio/.gitkeep
-!output/images/.gitkeep
-!output/videos/.gitkeep
-!output/subtitles/.gitkeep
-
-# Stories directory (uncomment to track stories with git)
-/stories/*
-!/stories/.gitkeep
+# === Generated output (all under generated/) ===
+# 全ての生成データは generated/ に集約されます
+/generated/*
+!/generated/.gitkeep
 
 # Large media files (these are typically generated, not source)
 *.mp4
 *.mp3
 *.wav
+
+# Old output directories (migrated to generated/)
+/output/
+/stories/
+
+# Session artifacts
+.freebuff_context.md

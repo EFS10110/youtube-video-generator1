@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.8%2B-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
+  <img src="https://img.shields.io/github/stars/EFS10110/youtube-video-generator1?style=social" alt="Stars">
+  <img src="https://img.shields.io/github/last-commit/EFS10110/youtube-video-generator1" alt="Last Commit">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white" alt="YouTube">
+  <img src="https://img.shields.io/badge/status-active-success" alt="Status">
+</p>
+
 # 🎬 YouTube動画自動生成システム
 
 AIが生成したストーリースクリプトから、音声・字幕・動画を自動生成するシステムです。
