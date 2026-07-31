@@ -120,6 +120,15 @@ def generate_video_from_script(
     if not script_text:
         script_text = content
 
+    # 先頭の「タイトル:」行を本文から除去（inbox方式の台本対応）
+    body_lines = script_text.split("\n")
+    while body_lines and body_lines[0].strip().startswith("タイトル:"):
+        body_lines.pop(0)
+    script_text = "\n".join(body_lines).strip()
+    if not script_text:
+        script_text = content
+
+
     safe_print(f"\n[FILM] 「{title}」の動画生成を開始します...")
 
     # 1. 音声生成
